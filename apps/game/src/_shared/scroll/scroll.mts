@@ -58,7 +58,9 @@ export const Scroll = component<ScrollOptions>({
 		const scroll = append(
 			element('section', {
 				classes: styles.scroll,
-				'data-stage': 'hidden',
+				dataSet: {
+					stage: 'hidden',
+				},
 				on: {
 					// Unrolling, rolling up and slicing end with an animation on the scroll itself, after which it settles.
 					animationend(event) {

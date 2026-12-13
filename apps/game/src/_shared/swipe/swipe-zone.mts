@@ -192,7 +192,9 @@ export const SwipeZone = component<SwipeZoneOptions>({
 
 		const zone = element('div', {
 			classes: styles.zone,
-			'data-open': 'false',
+			dataSet: {
+				open: 'false',
+			},
 			on: {
 				pointerdown(event) {
 					// A stroke begun while held is never taken up: it would answer when the hold ends.

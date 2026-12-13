@@ -109,7 +109,9 @@ export const Finished = component<FinishedOptions>({
 		const showResults = () => replace(
 			element('section', {
 				classes: styles.results,
-				'data-outcome': 'finished',
+				dataSet: {
+					outcome: 'finished',
+				},
 				children: create(ScrollSheet, {
 					fill: true,
 					unroll: true,
@@ -186,7 +188,9 @@ export const Finished = component<FinishedOptions>({
 		const showEndlessUnlocked = () => replace(
 			element('section', {
 				classes: styles.results,
-				'data-outcome': 'endless-unlocked',
+				dataSet: {
+					outcome: 'endless-unlocked',
+				},
 				children: create(ScrollSheet, {
 					unroll: true,
 					children: element('div', {

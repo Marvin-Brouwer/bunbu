@@ -55,7 +55,9 @@ export const Fallen = component<FallenOptions>({
 		append(
 			element('section', {
 				classes: styles.results,
-				'data-outcome': 'fallen',
+				dataSet: {
+					outcome: 'fallen',
+				},
 				children: create(ScrollSheet, {
 					fill: true,
 					unroll: true,
