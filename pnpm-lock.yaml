@@ -30,26 +30,26 @@ importers:
         specifier: ^5.3.0
         version: 5.3.0
       '@rooted/components':
-        specifier: 1.0.0-alpha.26
-        version: 1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.0.0-beta.11
+        version: 1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@rooted/markdown':
-        specifier: 1.0.0-alpha.14
-        version: 1.0.0-alpha.14(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.0.0-beta.13
+        version: 1.0.0-beta.13(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@rooted/observers':
-        specifier: 1.0.0-alpha.1
-        version: 1.0.0-alpha.1
+        specifier: 1.0.0-beta.2
+        version: 1.0.0-beta.2
       '@rooted/pwa':
-        specifier: 1.0.0-alpha.7
-        version: 1.0.0-alpha.7(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+        specifier: 1.0.0-beta.12
+        version: 1.0.0-beta.12(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
       '@rooted/router':
-        specifier: 1.0.0-alpha.34
-        version: 1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.0.0-beta.21
+        version: 1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@rooted/storage':
-        specifier: 1.0.0-alpha.13
-        version: 1.0.0-alpha.13(@rooted/util@1.0.0-alpha.15)
+        specifier: 1.0.0-beta.5
+        version: 1.0.0-beta.5(@rooted/util@1.0.0-beta.4)
       '@rooted/store':
-        specifier: 1.0.0-alpha.14
-        version: 1.0.0-alpha.14
+        specifier: 1.0.0-beta.7
+        version: 1.0.0-beta.7
       dompurify:
         specifier: ^3.4.16
         version: 3.4.16
@@ -67,11 +67,11 @@ importers:
         specifier: ^1.64.0
         version: 1.64.0
       '@rooted-adapters/github-pages':
-        specifier: 1.0.0-alpha.31
-        version: 1.0.0-alpha.31(@rooted/adapter@1.0.0-alpha.31(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.0.0-beta.29
+        version: 1.0.0-beta.29(@rooted/adapter@1.0.0-beta.29(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@rooted/application':
-        specifier: 1.0.0-alpha.45
-        version: 1.0.0-alpha.45(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/router@1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@26.6.4)(rolldown@1.2.12)(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        specifier: 1.0.0-beta.30
+        version: 1.0.0-beta.30(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/router@1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@26.6.4)(rolldown@1.2.12)(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       '@types/three':
         specifier: ^0.186.0
         version: 0.186.0
@@ -92,7 +92,7 @@ importers:
         version: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1)
       vitest:
         specifier: ^5.0.3
-        version: 5.0.3(@types/node@26.6.4)(happy-dom@20.14.5)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.0.3(@types/node@26.6.4)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
 
   assets:
     devDependencies:
@@ -156,7 +156,7 @@ importers:
         version: 7.0.2
       vitest:
         specifier: ^5.0.3
-        version: 5.0.3(@types/node@26.6.4)(happy-dom@20.14.5)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+        version: 5.0.3(@types/node@26.6.4)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       zstdify:
         specifier: ^1.4.0
         version: 1.4.0
@@ -1545,16 +1545,16 @@ packages:
     cpu: [x64]
     os: [win32]
 
-  '@rooted-adapters/github-pages@1.0.0-alpha.31':
-    resolution: {integrity: sha512-NR86NUDy8/7BbA8L+6bKm9jaZIyLR7SeBMhU/ZRW3uHDc+6MwZAN9KjoRfqnKTEjgtEsQLi05IrERdy2ojbGNg==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted-adapters/github-pages@1.0.0-beta.29':
+    resolution: {integrity: sha512-t3CVQRdTUv1Sl5omSYCu6QzQaCVpM/5lSDufcjo2+xxWExNUubhkJULmETfQGnITetR1HPr0h9NKD98wNcFuow==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/adapter': 1.0.0-alpha.31
+      '@rooted/adapter': 1.0.0-beta.29
       vite: '>= 8.0.1'
 
-  '@rooted/adapter@1.0.0-alpha.31':
-    resolution: {integrity: sha512-ZXbiHbD/fyNWjEI5pbPclpFpmdlI56r4IxGqOux20UUnQpVNVvJeaH+HrLPMIthbGB0/8xdcWfv1ZDlxqp4xyg==}
-    engines: {node: '>=22.15.0', pnpm: '>=10.0.0'}
+  '@rooted/adapter@1.0.0-beta.29':
+    resolution: {integrity: sha512-jMV9qZxK2+DKvESF60ZpC7nmvA98Hp2yvdyPdmJyQxiysoT9NnvJM3xJfVwV5HlPjZxBjOVjtWBCfeeE+mhdVg==}
+    engines: {node: '>=22.15.0'}
     peerDependencies:
       rolldown: '>= 1.0.0'
       vite: '>= 8.0.1'
@@ -1562,88 +1562,88 @@ packages:
       rolldown:
         optional: true
 
-  '@rooted/application@1.0.0-alpha.45':
-    resolution: {integrity: sha512-qQMJm1N5UVE1sh7BeWsIzgi8IqaW57lpTlyycwYq33wo78mTuS5U25P796xcOfe8jb31BswgNfioi3fy5h2Reg==}
-    engines: {node: '>=22.12.0', pnpm: '>=10.0.0'}
+  '@rooted/application@1.0.0-beta.30':
+    resolution: {integrity: sha512-bBxW3BeJIZCdlOD2eptdbNWx3eUajxWl8nPBNq7ZoG9bVtpfsjShgwutmT2RK+p0qVOHgdMpB1OQrdI2v8Zgkg==}
+    engines: {node: '>=22.12.0'}
     peerDependencies:
-      '@rooted/components': 1.0.0-alpha.26
+      '@rooted/components': 1.0.0-beta.11
       vite: '>= 8.0.1'
       vite-plugin-pwa: '>= 1.2.0'
 
-  '@rooted/components@1.0.0-alpha.26':
-    resolution: {integrity: sha512-w9MX2/cwijG/+imN1LKLLzWuiv6N8GTiJPF5R76iWoIceaP4E8Z4oI7SbvQONeYBxUmwdYkt1DNjzZ+9dAniGA==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/components@1.0.0-beta.11':
+    resolution: {integrity: sha512-SKS4KJGgsh273teNuDQgVKgoU2HaLR0K/cxQBgrOdVzbbX4bAvaMtOWsvsmC0u5a+XbZOEbEL0YSazY/Vn+twg==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
       vite: '>=8.0.1'
 
-  '@rooted/dom-globals@1.0.0-alpha.2':
-    resolution: {integrity: sha512-ytXO5EKEpLE0Z3WdUFadZamSLS4oUsfauT18enEIjH7Dm9URSHZC6+CnXDd9+O2lyQyiF+8LQSYe3pXCepXRhg==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/dom-globals@1.0.0-beta.5':
+    resolution: {integrity: sha512-GJmnEBVDyxjnbg+luA09hGfHTx83Hk+gZElelexZ9hJUlJFs4b1bSJ0OdtD+dl/zMFuPFLA4tLKc9ROhakBDuA==}
+    engines: {node: '>=22.0.0'}
 
-  '@rooted/elements@1.0.0-alpha.17':
-    resolution: {integrity: sha512-dF/nBn53NTyHQZGsXp7fJ5Qt5nbkiShefyHkm40uSmJD8jIhUOZydgC2NKrJN8s3Lhqi/WgT4u7+1kw2P9ao5A==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/elements@1.0.0-beta.7':
+    resolution: {integrity: sha512-/nkv/bOAUVUhgFq+zIyfBFwMBdCdzbYthg5vG1+oKiQpjrKkr9gB03ZMoGL3iPPP6rvjialcvO9AMszOjVf0Nw==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/events': 1.0.0-alpha.17
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/events': 1.0.0-beta.5
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/events@1.0.0-alpha.17':
-    resolution: {integrity: sha512-0jRRxBlmJeEc9e+oJTM396pPoli4zbyU4C5IGqqyZX9w2n1B4qS9S54m3WjqNlKzsWQch5yuCkRYhbFaQP4Peg==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/events@1.0.0-beta.5':
+    resolution: {integrity: sha512-vbeBtYKBdy9j6ooeOOuFL3P9fSxlpMgQFKfLYAdez7cE6au6PTmwabN3zSYGNEsliLHbSVs70pefNMp/6sFmOg==}
+    engines: {node: '>=22.0.0'}
 
-  '@rooted/markdown@1.0.0-alpha.14':
-    resolution: {integrity: sha512-3o6TJkuqdN+zHZKFBULEeui3DQwkmgcRpQY4BaGbsO+ZUdLJNyNuN6hxBWo+wTxEZcICvPhSaVTDTRS+Z6i5aA==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/markdown@1.0.0-beta.13':
+    resolution: {integrity: sha512-mYq6k/H2SBNMWibrO7d6Z4OHW3Vz8UQXqgqF+7vVj8w6/h/Bgn/+bV/qlii5z0asm4kFTG2GYgL4/PAx0XCu2g==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/components': 1.0.0-alpha.26
+      '@rooted/components': 1.0.0-beta.11
       vite: '>=8.0.1'
 
-  '@rooted/observers@1.0.0-alpha.1':
-    resolution: {integrity: sha512-OboEhwAhrrqSfP/ULjcW2rOYsWvY4L4UAjbIwPABa5KWNjV+UIXwB8+8GvIvfFUvdP0x5SVqrgalRVDz90+RoA==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/observers@1.0.0-beta.2':
+    resolution: {integrity: sha512-PAGqcLfR8VQLDEbv9nsUBQgQm6/BcZMMO/+87E++8lN7JV1Mdadjp3Q2s4jiO6ub4W9nW2cwJNbaHetNYq2qlw==}
+    engines: {node: '>=22.0.0'}
 
-  '@rooted/prerender@1.0.0-alpha.3':
-    resolution: {integrity: sha512-E/O2ZL02HGp8m1sMxpmgeGcjTMMbCrl5urc/09jQ8DeHoWyc47K+KBgUaROpQo9zMtvrLN3XX//b5yGmPSBo4A==}
-    engines: {node: '>=22.15.0', pnpm: '>=10.0.0'}
+  '@rooted/prerender@1.0.0-beta.7':
+    resolution: {integrity: sha512-LFRAb1+QX69MbvZMajb9PSOg4pjkl2uEYVKhY6Z5UNvtN4f1VOnbq++4LzMJ+XuoF6Q1OIfQzxHQ67/BPWGlNw==}
+    engines: {node: '>=22.15.0'}
 
-  '@rooted/pwa@1.0.0-alpha.7':
-    resolution: {integrity: sha512-OkqCIdAXaeSQUERNA7VepBJv5eZGHiHhH2pE2d9HyDAqNCBx5ih4wYqM+mrgfSdN1sApat72Pp4beZ+4ST5eXA==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/pwa@1.0.0-beta.12':
+    resolution: {integrity: sha512-uUtI22reQYPwI9aydyvMCSLGLDug+ujo5+olkceSeQEtkgttUasd0H8PRdSH3fDpAGS91quFaPXgJlqgFyE17A==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/components': 1.0.0-alpha.26
+      '@rooted/components': 1.0.0-beta.11
 
-  '@rooted/router@1.0.0-alpha.34':
-    resolution: {integrity: sha512-Q7CYKYNcy2zQTVDc8XJMlYpAdxk73jZGXqFv4yec9idSUoicE2F5AIbAaWcXZGViOf1UdAjN2PotfPloXdTNgg==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/router@1.0.0-beta.21':
+    resolution: {integrity: sha512-butTezjO+I+QLhaIIr94qL48mQtMl/1yRYdlHGXwsU+1NZBCNoWRp9g8V/tKZTLOOWsM3/EzaU7O4mZOw4ZhQg==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/components': 1.0.0-alpha.26
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/components': 1.0.0-beta.11
+      '@rooted/util': 1.0.0-beta.4
       vite: '>=8.0.1'
 
-  '@rooted/seo@1.0.0-alpha.22':
-    resolution: {integrity: sha512-54Ww4XhV3UaN08zerSppnAQafd+aBN+dkDsHR4KjMcoTpfDJUXK9sZlBINmTslXyN5LnFLADZlCp0cx+7IKV2A==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/seo@1.0.0-beta.26':
+    resolution: {integrity: sha512-qyc8uG+gwnhe6wBRsNa1eqr7vUp4tsjZMjxofDHM040oySsBRCLRrssWnDwbfUSAjxfgUO0hQY+ultwmS67OAg==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/router': 1.0.0-alpha.34
+      '@rooted/router': 1.0.0-beta.21
       vite: '>=8.0.1'
       vite-plugin-pwa: '>= 1.2.0'
     peerDependenciesMeta:
       '@rooted/router':
         optional: true
 
-  '@rooted/storage@1.0.0-alpha.13':
-    resolution: {integrity: sha512-Eihon4ilvzIN21Lavxp+Xl1BJvpgG+OKb7njJV/GOHzEtK1NhbKYR1v8J7FK8yEl7UvSoBt+ARHSePO1KkHhgw==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/storage@1.0.0-beta.5':
+    resolution: {integrity: sha512-R4p1CNcT5nm9ufBdPj6hvzyxhndifyWyBmLMrPG/IYgVoegTg7bKVN++k+fY1/5v7Loju0M8f12kTz798ohrsQ==}
+    engines: {node: '>=22.0.0'}
     peerDependencies:
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/store@1.0.0-alpha.14':
-    resolution: {integrity: sha512-mVRSBWKKKkRzI+unEhQ4meV2qFxAaJ/od3r3llUYUwUOXEunzWnGxdiJGOLrHJjyy+q94/9Gy3x2AeUf0xiimw==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/store@1.0.0-beta.7':
+    resolution: {integrity: sha512-3lCcBt9nPsahV9DTceRRK3kQj2RMxKo4N9BbPZsWKH9s7k/kz2e8grgbIfRZJ2qo52LXzyd1qgV+VEsla1Mkog==}
+    engines: {node: '>=22.0.0'}
 
-  '@rooted/util@1.0.0-alpha.15':
-    resolution: {integrity: sha512-Nde5uPuf1QnYs5D21o3kBVK3FRyBX0Kj80VoAJwFliTzYGv6ZRi2iqSpVc7OcUe/G1muMa9G+8jT34YE2MCkxA==}
-    engines: {node: '>=22.0.0', pnpm: '>=10.0.0'}
+  '@rooted/util@1.0.0-beta.4':
+    resolution: {integrity: sha512-9/5sNPOJ+6uli8RMRDgLcg8cZAG4YVfm1QiCKz9a+9D1jTpEa+GQV8HDsItapd9l4v7GnBNIa1f8sUqBVcEh0Q==}
+    engines: {node: '>=22.0.0'}
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     resolution: {integrity: sha512-/67zpWDBLV+oYAEL682s1ktXL0HgqX76f6gaVGkGnVZlBbm1zd0v4Bz8MFF2GGhoX9rvfq3KSQHubFHwa6w6/Q==}
@@ -2215,6 +2215,7 @@ packages:
   dts-resolver@3.0.0:
     resolution: {integrity: sha512-1T1f+z+4tl9XD+m+0HBgWoL/nm0bOIffyWaUuUSBlFg/86IWvfx+wjNaO/ybU0AJzG9/Mi5hBUgGV6zCmWEN7Q==}
     engines: {node: ^22.18.0 || >=24.0.0}
+    deprecated: 'Deprecated: oxc-resolver now has a built-in .d.ts resolver. Use ResolverFactory#resolveDtsSync from oxc-resolver >= 11.25.0 instead. See https://github.com/sxzz/dts-resolver#migration'
     peerDependencies:
       oxc-resolver: '>=11.0.0'
     peerDependenciesMeta:
@@ -2419,8 +2420,8 @@ packages:
     resolution: {integrity: sha512-5v6yZd4JK3eMI3FqqCouswVqwugaA9r4dNZB1wwcmrD02QkV5H0y7XBQW8QwQqEaZY1pM9aqORSORhJRdNK44Q==}
     engines: {node: '>=6.0'}
 
-  happy-dom@20.14.5:
-    resolution: {integrity: sha512-x/RzkpWO40bTjIoT30iQtt64FLLmH/iRcUCN2X//bLx7H3ifkdfPXyqsro/OYtqzIAhiLMMA7mmiOR9C3NOKjQ==}
+  happy-dom@21.0.4:
+    resolution: {integrity: sha512-tFm+GaLBgo6o0awHnvHaNoraVo27qJ+2tZEtZ+cIa08hXbeitrxAJajLI05hsUy/2/YTKcUjQYzHe5mCcraLBw==}
     engines: {node: '>=20.0.0'}
 
   has-bigints@1.1.0:
@@ -2755,12 +2756,15 @@ packages:
   magic-string@1.4.3:
     resolution: {integrity: sha512-z12OxmaPGE0F4xlpGdjuAUckipLpQlTAuAmyGhNoD7ODpYUzvDfvtxUbjM/jwznyP178oju/KDdyi220wNJ0RQ==}
 
+  magic-string@1.4.5:
+    resolution: {integrity: sha512-oLLC2+YvQUfAa+vxoufE/yc1icb87M9iXIRqAoR/2EhE/8cb3SF/+Gi0c2By1B+5Vz2e2vQtUvHiu1+63Znh+w==}
+
   markdown-it@15.0.2:
     resolution: {integrity: sha512-q4IGxMv56jCqT4OCRCADBoDP3LO4MhmTXjFbphHPXs4g3j9Xg5RDnxqN8IF/3vIWEU+VCnUq+7JUg/cfy2E6Qw==}
     hasBin: true
 
-  marked@18.1.0:
-    resolution: {integrity: sha512-PamYXWWWg2nboG3oX5Ffzpy3EFZROqZJK9hSlMmUnekp7TxPs5DcT95vwd46m73/exfKCRVMtgXoPMI4FEJL6w==}
+  marked@18.4.1:
+    resolution: {integrity: sha512-t0LCLuEv9HH38OZDnLhwUQZ/bwCeg0tK8eY3ssZHKEtiYW0nS5CKWqwETSt/pP6OC46Zwa26S1m5bwbjKTJgPA==}
     engines: {node: '>= 20'}
     hasBin: true
 
@@ -3514,12 +3518,15 @@ packages:
 
   yuku-ast@0.10.2:
     resolution: {integrity: sha512-UnG9mA6giglCvSErft2/40TVFX750Sj1xgwddPLpG7J7rlr/P1wPADg9G2RK+d/1tNLtRVoLdMMOMVBB9561TQ==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-codegen@0.10.2:
     resolution: {integrity: sha512-hentl2dtrF6cPjiAirtkfxfFZBA6Hdm61UqRJ7cA0qrlDNMk9PZGOjw5w1mx3E0hu/6pHcJF4dJW+D0SXHPZOA==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   yuku-parser@0.10.2:
     resolution: {integrity: sha512-CgaU0/PPjCAIEZ3WQroosOxTY3eeKldAN3h+vk8pMNz4+jl1CZzBR4pW+K/rRPF112VooCL5FdjJoiMNjDrL2A==}
+    deprecated: 'Yuku is now one package with one core. Use "yuku" instead: https://yuku.fyi/javascript/. Existing installs keep working but get no more fixes.'
 
   zstdify@1.4.0:
     resolution: {integrity: sha512-Ap0KAKZ2JJ4QwG7Wj4E4ZE8tMcooe90X988cSkB29yAdU9kbp8/VLqFVqyoeY0g80dRK3tswG4lPPDzZVVuBwQ==}
@@ -4735,14 +4742,14 @@ snapshots:
   '@rollup/rollup-win32-x64-msvc@4.64.1':
     optional: true
 
-  '@rooted-adapters/github-pages@1.0.0-alpha.31(@rooted/adapter@1.0.0-alpha.31(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted-adapters/github-pages@1.0.0-beta.29(@rooted/adapter@1.0.0-beta.29(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/adapter': 1.0.0-alpha.31(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/adapter': 1.0.0-beta.29(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@rooted/adapter@1.0.0-alpha.31(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/adapter@1.0.0-beta.29(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/prerender': 1.0.0-alpha.3
+      '@rooted/prerender': 1.0.0-beta.7
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
     optionalDependencies:
       rolldown: 1.2.12
@@ -4750,13 +4757,13 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@rooted/application@1.0.0-alpha.45(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/router@1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@26.6.4)(rolldown@1.2.12)(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/application@1.0.0-beta.30(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/router@1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@types/node@26.6.4)(rolldown@1.2.12)(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/adapter': 1.0.0-alpha.31(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-      '@rooted/components': 1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-      '@rooted/pwa': 1.0.0-alpha.7(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
-      '@rooted/seo': 1.0.0-alpha.22(@rooted/router@1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/adapter': 1.0.0-beta.29(rolldown@1.2.12)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/components': 1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/pwa': 1.0.0-beta.12(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))
+      '@rooted/seo': 1.0.0-beta.26(@rooted/router@1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/util': 1.0.0-beta.4
       '@vite-pwa/assets-generator': 2.0.0(@types/node@26.6.4)
       sonda: 0.14.0
       tinyglobby: 0.2.17
@@ -4769,58 +4776,60 @@ snapshots:
       - rolldown
       - utf-8-validate
 
-  '@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/elements': 1.0.0-alpha.17(@rooted/events@1.0.0-alpha.17)(@rooted/util@1.0.0-alpha.15)
-      '@rooted/util': 1.0.0-alpha.15
-      magic-string: 1.4.3
+      '@rooted/elements': 1.0.0-beta.7(@rooted/events@1.0.0-beta.5)(@rooted/util@1.0.0-beta.4)
+      '@rooted/util': 1.0.0-beta.4
+      lightningcss: 1.33.0
+      magic-string: 1.4.5
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
     transitivePeerDependencies:
       - '@rooted/events'
 
-  '@rooted/dom-globals@1.0.0-alpha.2':
+  '@rooted/dom-globals@1.0.0-beta.5':
     dependencies:
-      happy-dom: 20.14.5
+      happy-dom: 21.0.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@rooted/elements@1.0.0-alpha.17(@rooted/events@1.0.0-alpha.17)(@rooted/util@1.0.0-alpha.15)':
+  '@rooted/elements@1.0.0-beta.7(@rooted/events@1.0.0-beta.5)(@rooted/util@1.0.0-beta.4)':
     dependencies:
-      '@rooted/events': 1.0.0-alpha.17
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/events': 1.0.0-beta.5
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/events@1.0.0-alpha.17':
+  '@rooted/events@1.0.0-beta.5':
     dependencies:
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/markdown@1.0.0-alpha.14(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/markdown@1.0.0-beta.13(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/components': 1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/components': 1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
       gray-matter: 4.0.3
       html-minifier-terser: 7.2.0
-      marked: 18.1.0
+      magic-string: 1.4.5
+      marked: 18.4.1
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
 
-  '@rooted/observers@1.0.0-alpha.1': {}
+  '@rooted/observers@1.0.0-beta.2': {}
 
-  '@rooted/prerender@1.0.0-alpha.3':
+  '@rooted/prerender@1.0.0-beta.7':
     dependencies:
-      '@rooted/dom-globals': 1.0.0-alpha.2
-      happy-dom: 20.14.5
+      '@rooted/dom-globals': 1.0.0-beta.5
+      happy-dom: 21.0.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@rooted/pwa@1.0.0-alpha.7(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
+  '@rooted/pwa@1.0.0-beta.12(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))':
     dependencies:
-      '@rooted/components': 1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/components': 1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
 
-  '@rooted/router@1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/router@1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
-      '@rooted/components': 1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
-      '@rooted/dom-globals': 1.0.0-alpha.2
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/components': 1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/dom-globals': 1.0.0-beta.5
+      '@rooted/util': 1.0.0-beta.4
       jiti: 2.7.0
       tinyglobby: 0.2.17
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
@@ -4828,23 +4837,23 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@rooted/seo@1.0.0-alpha.22(@rooted/router@1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
+  '@rooted/seo@1.0.0-beta.26(@rooted/router@1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(vite-plugin-pwa@2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))':
     dependencies:
       tinyglobby: 0.2.17
       vite: 8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)
       vite-plugin-pwa: 2.0.0(@vite-pwa/assets-generator@2.0.0(@types/node@26.6.4))(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))(workbox-build@7.4.1)(workbox-window@7.4.1)
     optionalDependencies:
-      '@rooted/router': 1.0.0-alpha.34(@rooted/components@1.0.0-alpha.26(@rooted/events@1.0.0-alpha.17)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-alpha.15)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
+      '@rooted/router': 1.0.0-beta.21(@rooted/components@1.0.0-beta.11(@rooted/events@1.0.0-beta.5)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)))(@rooted/util@1.0.0-beta.4)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
 
-  '@rooted/storage@1.0.0-alpha.13(@rooted/util@1.0.0-alpha.15)':
+  '@rooted/storage@1.0.0-beta.5(@rooted/util@1.0.0-beta.4)':
     dependencies:
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/store@1.0.0-alpha.14':
+  '@rooted/store@1.0.0-beta.7':
     dependencies:
-      '@rooted/util': 1.0.0-alpha.15
+      '@rooted/util': 1.0.0-beta.4
 
-  '@rooted/util@1.0.0-alpha.15': {}
+  '@rooted/util@1.0.0-beta.4': {}
 
   '@trickfilm400/rollup-plugin-off-main-thread@3.0.0-pre1':
     dependencies:
@@ -5556,7 +5565,7 @@ snapshots:
       section-matter: 1.0.0
       strip-bom-string: 1.0.0
 
-  happy-dom@20.14.5:
+  happy-dom@21.0.4:
     dependencies:
       '@types/node': 26.6.4
       '@types/whatwg-mimetype': 3.0.2
@@ -5880,6 +5889,10 @@ snapshots:
     dependencies:
       '@jridgewell/sourcemap-codec': 1.6.0
 
+  magic-string@1.4.5:
+    dependencies:
+      '@jridgewell/sourcemap-codec': 1.6.0
+
   markdown-it@15.0.2:
     dependencies:
       argparse: 3.0.2
@@ -5889,7 +5902,7 @@ snapshots:
       punycode.js: 2.3.1
       uc.micro: 3.0.0
 
-  marked@18.1.0: {}
+  marked@18.4.1: {}
 
   math-intrinsics@1.1.0: {}
 
@@ -6581,7 +6594,7 @@ snapshots:
       tsx: 4.23.15
       yaml: 2.9.1
 
-  vitest@5.0.3(@types/node@26.6.4)(happy-dom@20.14.5)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
+  vitest@5.0.3(@types/node@26.6.4)(happy-dom@21.0.4)(jsdom@30.1.2)(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1)):
     dependencies:
       '@types/chai': 5.2.3
       '@vitest/mocker': 5.0.3(vite@8.3.3(@types/node@26.6.4)(esbuild@0.28.2)(jiti@2.7.0)(terser@5.51.2)(tsx@4.23.15)(yaml@2.9.1))
@@ -6599,7 +6612,7 @@ snapshots:
       why-is-node-running: 3.2.1
     optionalDependencies:
       '@types/node': 26.6.4
-      happy-dom: 20.14.5
+      happy-dom: 21.0.4
       jsdom: 30.1.2
     transitivePeerDependencies:
       - msw
