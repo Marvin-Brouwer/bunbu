@@ -165,7 +165,9 @@ export const StagePicker = component({
 			const result = endlessResultOf()
 			return element('label', {
 				classes: styles.stage,
-				'data-locked': String(locked),
+				dataSet: {
+					locked,
+				},
 				children: [
 					element('input', {
 						type: 'radio',
@@ -250,7 +252,9 @@ export const StagePicker = component({
 					const locked = !unlocked(stage)
 					return element('label', {
 						classes: styles.stage,
-						'data-locked': String(locked),
+						dataSet: {
+							locked,
+						},
 						children: [
 							element('input', {
 								type: 'radio',

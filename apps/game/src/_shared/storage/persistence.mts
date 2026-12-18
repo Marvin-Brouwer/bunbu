@@ -8,6 +8,7 @@
  */
 
 import { uncompress } from '@bunbu/data'
+import type { JsonSafe } from '@rooted/storage/web'
 import { Immutable, type StateObject, type Store } from '@rooted/store'
 import { highScores } from '../../fight/state/highscores.mts'
 import { lastRun, type LastRunState } from '../../fight/state/lastrun.mts'
@@ -168,7 +169,7 @@ export async function parseLibrary(files: readonly Uint8Array[]): Promise<Librar
 }
 
 /** Saves `pick(state)` on every change of `store`. */
-function save<TState extends StateObject>(store: Store<TState>, key: StoredKey, signal: AbortSignal, pick: (state: TState) => unknown): void {
+function save<TState extends StateObject, TData extends JsonSafe<TData>>(store: Store<TState>, key: StoredKey, signal: AbortSignal, pick: (state: TState) => TData): void {
 	store.on('change', signal, ({ detail }) => { write(key, pick(detail.state as TState)) })
 }
 

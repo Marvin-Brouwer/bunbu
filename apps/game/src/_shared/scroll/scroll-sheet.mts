@@ -27,9 +27,11 @@ export const ScrollSheet = component<ScrollSheetOptions>({
 		append(
 			element('div', {
 				classes: styles.paper,
-				'data-footer': String(footer !== undefined),
-				'data-fill': String(options.fill ?? false),
-				'data-unroll': String(options.unroll ?? false),
+				dataSet: {
+					footer: footer !== undefined,
+					fill: options.fill ?? false,
+					unroll: options.unroll ?? false,
+				},
 				children: [
 					element('div', {
 						classes: styles.rod,

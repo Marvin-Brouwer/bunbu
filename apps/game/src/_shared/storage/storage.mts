@@ -9,7 +9,7 @@
  * until the parsers in `persistence.mts` have checked it.
  */
 
-import { localStorage } from '@rooted/storage/web'
+import { localStorage, type JsonSafe } from '@rooted/storage/web'
 
 /** The version of the stored shapes. Raise it when one changes, and migrate in `read` if it is worth keeping. */
 export const storedVersion = 1
@@ -31,9 +31,12 @@ export function read(key: StoredKey): unknown {
 }
 
 /** Saves a value. A full or blocked storage drops the write: the game plays on without saving. */
-export function write(key: StoredKey, data: unknown): void {
+export function write<TData extends JsonSafe<TData>>(key: StoredKey, data: TData): void {
 	try {
-		localStorage.set(keyOf(key), { version: storedVersion, data })
+		// `data` was checked by the bound on TData. Wrapped in the envelope as `unknown`, because TypeScript
+		// can't follow JsonSafe into a generic member.
+		const envelope: { version: number, data: unknown } = { version: storedVersion, data }
+		localStorage.set(keyOf(key), envelope)
 	} catch (error) {
 		console.warn(`[bunbu] could not save ${key}`, error)
 	}

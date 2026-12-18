@@ -31,7 +31,9 @@ export const MenuScreen = component<MenuScreenOptions>({
 		append(
 			element('section', {
 				classes: styles.screen,
-				'data-docked': String(dock !== undefined),
+				dataSet: {
+					docked: dock !== undefined,
+				},
 				children: element('div', {
 					classes: styles.page,
 					children: [

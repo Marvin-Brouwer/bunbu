@@ -36,8 +36,10 @@ export const MistakeAnswer = component<MistakeAnswerOptions>({
 		append(
 			element('span', {
 				classes: styles.side,
-				'data-kind': kind,
-				'data-ordered': String(options.ordered),
+				dataSet: {
+					kind,
+					ordered: options.ordered,
+				},
 				children: [
 					element('span', {
 						classes: styles.sign,
