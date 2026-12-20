@@ -62,7 +62,9 @@ export const PracticeMiss = component<PracticeMissOptions>({
 							const verdict = verdictOf(ambush.kind, option)
 							return element('li', {
 								classes: styles.missOption,
-								'data-verdict': verdict === undefined ? 'none' : verdict.sign === '✓' ? 'right' : 'wrong',
+								dataSet: {
+									verdict: verdict === undefined ? 'none' : verdict.sign === '✓' ? 'right' : 'wrong',
+								},
 								children: [
 									element('span', {
 										classes: styles.missMark,

@@ -53,8 +53,10 @@ export const ScrollOption = component<ScrollOptionOptions>({
 		const line = append(
 			element('li', {
 				classes: styles.option,
-				'data-kind': kind,
-				'data-picked': 'false',
+				dataSet: {
+					kind,
+					picked: 'false',
+				},
 			})
 		)
 		line.style.setProperty('--cut-left', `${cut.left}%`)

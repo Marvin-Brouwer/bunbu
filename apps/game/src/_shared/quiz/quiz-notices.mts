@@ -22,7 +22,9 @@ export const LoadProblems = component<LoadProblemsOptions>({
 		append(
 			element('div', {
 				classes: styles.notice,
-				'data-severity': 'problem',
+				dataSet: {
+					severity: 'problem',
+				},
 				role: 'alert',
 				children: [
 					element('p', {
@@ -55,7 +57,9 @@ export const DuplicatesNotice = component<DuplicatesNoticeOptions>({
 		append(
 			element('div', {
 				classes: styles.notice,
-				'data-severity': 'warning',
+				dataSet: {
+					severity: 'warning',
+				},
 				role: 'status',
 				children: [
 					element('p', {
@@ -102,7 +106,9 @@ export const FitNotice = component<FitNoticeOptions>({
 		append(
 			element('div', {
 				classes: styles.notice,
-				'data-severity': unplayable ? 'problem' : 'warning',
+				dataSet: {
+					severity: unplayable ? 'problem' : 'warning',
+				},
 				role: 'status',
 				children: [
 					element('p', {

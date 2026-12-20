@@ -67,7 +67,9 @@ export const RunScreen = component<RunScreenOptions>({
 				classes: styles.run,
 				children: [
 					element('div', {
-						'data-layer': 'hud',
+						dataSet: {
+							layer: 'hud',
+						},
 						classes: [
 							styles.layer,
 							styles.hud,
@@ -77,7 +79,9 @@ export const RunScreen = component<RunScreenOptions>({
 						}),
 					}),
 					element('div', {
-						'data-layer': 'scroll',
+						dataSet: {
+							layer: 'scroll',
+						},
 						classes: [
 							styles.layer,
 							styles.scroll,
@@ -97,7 +101,9 @@ export const RunScreen = component<RunScreenOptions>({
 						],
 					}),
 					element('div', {
-						'data-layer': 'overlays',
+						dataSet: {
+							layer: 'overlays',
+						},
 						classes: [
 							styles.layer,
 							styles.overlays,

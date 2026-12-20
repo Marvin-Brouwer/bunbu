@@ -25,8 +25,12 @@ export const DuelStrip = component<DuelStripOptions>({
 		const strip = append(
 			element('div', {
 				classes: styles.duel,
-				'data-open': 'false',
-				'aria-hidden': 'true',
+				dataSet: {
+					open: 'false',
+				},
+				aria: {
+					hidden: 'true',
+				},
 				children: [
 					element('img', {
 						classes: [

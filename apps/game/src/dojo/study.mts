@@ -191,7 +191,9 @@ const StudySession = component<StudySessionOptions>({
 						}),
 						element(card.ordered ? 'ol' : 'ul', {
 							classes: styles.answers,
-							'data-type': card.type,
+							dataSet: {
+								type: card.type,
+							},
 							children: answers,
 						}),
 					],
